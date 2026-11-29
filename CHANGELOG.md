@@ -1,3 +1,15 @@
+## [1.0.2](https://github.com/Axeloooo/Signposted/compare/v1.0.1...v1.0.2) (2026-11-29)
+
+### Bug Fixes
+
+* rename leftover TripMate names to Signposted ([9785a49](https://github.com/Axeloooo/Signposted/commit/9785a4909110153c9e952345f1dc4ea2e35acdfd))
+
+### Infrastructure
+
+* **api:** Raised minimum versions of vulnerable Python dependencies ([b49560b](https://github.com/Axeloooo/Signposted/commit/b49560b9a083778449595b058e85fae0dddf51dc))
+* Refreshed root lockfile for undici, ip-address and brace-expansion advisories ([0eae09d](https://github.com/Axeloooo/Signposted/commit/0eae09d56df3ef4eb852fd27fcfd809791611a74))
+* **web:** Upgraded vitest to 4 and refreshed web lockfile for tinypool and undici advisories ([dee0081](https://github.com/Axeloooo/Signposted/commit/dee0081bc633f2dea46d78c1cde54bc6eae130dc))
+
 ## [1.0.1](https://github.com/Axeloooo/Signposted/compare/v1.0.0...v1.0.1) (2026-10-10)
 
 ### Infrastructure
